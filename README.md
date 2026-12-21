@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0198-house-robber](https://github.com/dpreethi12/leetcode/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/dpreethi12/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/dpreethi12/leetcode/tree/master/0322-coin-change) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dpreethi12/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/dpreethi12/leetcode/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [3660-jump-game-ix](https://github.com/dpreethi12/leetcode/tree/master/3660-jump-game-ix) |
 ## Memoization
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0290-word-pattern](https://github.com/dpreethi12/leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/dpreethi12/leetcode/tree/master/0383-ransom-note) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/dpreethi12/leetcode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dpreethi12/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/dpreethi12/leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3838-weighted-word-mapping](https://github.com/dpreethi12/leetcode/tree/master/3838-weighted-word-mapping) |
 ## Sliding Window
