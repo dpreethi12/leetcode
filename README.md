@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/dpreethi12/leetcode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2784-check-if-array-is-good](https://github.com/dpreethi12/leetcode/tree/master/2784-check-if-array-is-good) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/dpreethi12/leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dpreethi12/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/dpreethi12/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Two Pointers
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dpreethi12/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/dpreethi12/leetcode/tree/master/1665-minimum-initial-energy-to-finish-tasks) |
 | [2784-check-if-array-is-good](https://github.com/dpreethi12/leetcode/tree/master/2784-check-if-array-is-good) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dpreethi12/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/dpreethi12/leetcode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/dpreethi12/leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 ## Merge Sort
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/dpreethi12/leetcode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dpreethi12/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/dpreethi12/leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dpreethi12/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3838-weighted-word-mapping](https://github.com/dpreethi12/leetcode/tree/master/3838-weighted-word-mapping) |
 ## Sliding Window
 |  |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0169-majority-element](https://github.com/dpreethi12/leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/dpreethi12/leetcode/tree/master/0383-ransom-note) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dpreethi12/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -296,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0045-jump-game-ii](https://github.com/dpreethi12/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/dpreethi12/leetcode/tree/master/0055-jump-game) |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/dpreethi12/leetcode/tree/master/1665-minimum-initial-energy-to-finish-tasks) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dpreethi12/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/dpreethi12/leetcode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/dpreethi12/leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 ## Prefix Sum
