@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/dpreethi12/leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3660-jump-game-ix](https://github.com/dpreethi12/leetcode/tree/master/3660-jump-game-ix) |
 | [3838-weighted-word-mapping](https://github.com/dpreethi12/leetcode/tree/master/3838-weighted-word-mapping) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dpreethi12/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/dpreethi12/leetcode/tree/master/1674-minimum-moves-to-make-array-complementary) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dpreethi12/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Tree
 |  |
 | ------- |
