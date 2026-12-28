@@ -10,15 +10,12 @@ class Solution {
         for(int i = 1; i < n; i++){
              x = Math.max(Math.max(x, lights[i - 1]),lights[i]);
             p[i] = x == 0? x : x--;
-            //System.out.print(p[i]+" ");
         }
-        //System.out.println();
         x = 0;
         for(int i = n - 2; i >= 0; i--){
             x = Math.max(Math.max(x, lights[i + 1]),lights[i]);
     
             s[i] = x == 0? x : x--;
-             //System.out.print(s[i]+" ");
         }
 
         for(int i = 0; i < n; i++){
